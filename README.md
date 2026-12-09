@@ -1,21 +1,12 @@
 # Inferential Safety Lab
 
-See how analysis choices behave when data go wrong.
+How does an analysis change when measurements are missing or distorted? Inferential Safety Lab is a Python and Streamlit simulator that compares **four analysis pipelines** on synthetic data with a known answer. It tracks estimation error, interval coverage, and when a method withholds a result.
+
+[**Open the demo**](https://inferential-safety-lab.streamlit.app/) · [Worked experiment](#one-worked-result) · [Screenshot walkthrough](docs/screenshots.md) · [Run locally](#quick-start)
 
 [![CI](https://github.com/aldaqrouqtaysir/inferential-safety-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aldaqrouqtaysir/inferential-safety-lab/actions/workflows/ci.yml?query=branch%3Amain)
 
-[**Open the live demo**](https://inferential-safety-lab.streamlit.app/) ·
-[Run locally](#quick-start) · [Methods](docs/methods.md) ·
-[Screenshot gallery](docs/screenshots.md)
-
-Inferential Safety Lab creates synthetic data where the correct answer is known,
-removes or distorts some measurements, applies a fixed set of analysis
-approaches, and compares:
-
-- how close each approach came to the known answer;
-- how often it reported usable uncertainty;
-- whether it reported, withheld, or failed;
-- and how much data it changed or removed.
+In the frozen 160-dataset missingness experiment, a minimum-evidence rule withheld 117 results. Of the 43 intervals it did report, 41 contained the known answer. The app keeps those denominators visible so readers can interpret coverage alongside how often a method reports. [Methods](docs/methods.md)
 
 > **Scientific boundary:** This educational simulator uses synthetic data with a
 > known answer. It does not prove causal validity, choose a universally best
